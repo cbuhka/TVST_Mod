@@ -1,0 +1,6 @@
+{
+  "name": "tv-station-tycoon-desktop",
+  "productName": "TV Station Tycoon",
+  "version": "1.0.0",
+  "main": "boot.js"
+}
